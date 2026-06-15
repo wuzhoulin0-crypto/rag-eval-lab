@@ -1,0 +1,66 @@
+query,expected_chunk_id,query_type,expected_route,reference_answer
+PB100 支持 20W 快充吗？,faq_pb100_fastcharge,product_info,rag,PB100 支持 USB-C PD 20W 快充。
+PB100 能不能快充？,faq_pb100_fastcharge,product_info,rag,PB100 支持 PD 20W 快充。
+PB100 输出功率是多少？,product_pb100_detail,product_info,rag,PB100 USB-C 输出 20W，USB-A 输出 18W。
+PB100 可以带上飞机吗？,faq_pb100_flight,policy,rag,PB100 一般可以随身携带上飞机，不可托运。
+10000mAh 的 PB100 能上飞机吗？,faq_pb100_flight,policy,rag,通常低于 100Wh，可随身携带。
+PB200 可以带上飞机吗？,faq_pb200_flight,policy,rag,PB200 通常低于 100Wh，建议随身携带。
+PB200 容量是多少？,product_pb200_detail,product_info,rag,PB200 容量是 20000mAh。
+PB200 支持多少瓦输出？,product_pb200_detail,product_info,rag,PB200 支持 USB-C PD 22.5W 输出。
+PB300 需要自带线吗？,faq_pb300_plugin,product_info,rag,PB300 自带折叠 Type-C 插头。
+PB300 是不是自带 Type-C 插头？,faq_pb300_plugin,product_info,rag,PB300 自带折叠 Type-C 插头。
+PB300 适合什么场景？,product_pb300_detail,product_info,rag,PB300 适合短途通勤和应急补电。
+退货需要满足什么条件？,policy_after_sales_7day,after_sales,rag,7 天无理由退货需商品完好、配件齐全。
+7天无理由退货有什么要求？,policy_after_sales_7day,after_sales,rag,商品需保持完好且不影响二次销售。
+签收后多久可以换货？,policy_after_sales_15day_exchange,after_sales,rag,签收后 15 天内非人为质量问题可换货或维修。
+质量问题可以换新吗？,policy_after_sales_15day_exchange,after_sales,rag,15 天内非人为质量问题可申请换货。
+充电宝保修多久？,policy_warranty_powerbank,after_sales,rag,充电宝默认保修 12 个月，PB200 保修 18 个月。
+PB200 保修期多长？,policy_warranty_powerbank,after_sales,rag,PB200 保修 18 个月。
+申请退款多久到账？,policy_refund_process,after_sales,rag,仓库验收无误后一般 1-3 个工作日退款。
+退货退款流程是什么？,policy_refund_process,after_sales,rag,提交申请、寄回商品、仓库验收、发起退款。
+订单一般什么时候发货？,policy_shipping_delivery,logistics,rag,工作日 18:00 前付款通常当天出库。
+节假日物流会延迟吗？,policy_shipping_delivery,logistics,rag,节假日或促销高峰可能延迟 1-3 天。
+PB100 充不进去电怎么办？,sop_troubleshooting_not_charging,troubleshooting,rag,检查线材、充电器、接口并尝试复位。
+充电宝无法充电怎么处理？,sop_troubleshooting_not_charging,troubleshooting,rag,确认线材和充电器、检查接口、长按电源键复位。
+手机连上充电宝没有反应怎么办？,sop_troubleshooting_phone_not_charging,troubleshooting,rag,检查接口、剩余电量，并短按电源键激活输出。
+手机无法被充电宝充电怎么排查？,sop_troubleshooting_phone_not_charging,troubleshooting,rag,检查兼容线材、电量和输出激活。
+充电宝发热正常吗？,sop_troubleshooting_overheat,troubleshooting,rag,轻微发热正常，烫手、鼓包、异味需停止使用。
+充电宝烫手怎么办？,sop_troubleshooting_overheat,troubleshooting,rag,立即停止使用并联系售后。
+包装里有数据线吗？,faq_cable_in_box,product_info,rag,默认附赠一根 C-C 数据线。
+买充电宝会送 C-C 线吗？,faq_cable_in_box,product_info,rag,PB100、PB200、PB300 默认附赠 C-C 数据线。
+PB100 有什么颜色？,faq_color_options,product_info,rag,PB100 有黑色、白色和蓝色。
+PB300 有粉色吗？,faq_color_options,product_info,rag,PB300 提供粉色、白色和绿色。
+怎么申请电子发票？,policy_invoice,after_sales,rag,下单后可在订单页面申请电子发票。
+开发票需要多久？,policy_invoice,after_sales,rag,电子发票通常 1-3 个工作日开具。
+什么时候需要转人工？,policy_manual_transfer,support,rag,投诉、情绪激烈、无法识别意图等情况建议转人工。
+连续两轮没解决问题怎么办？,policy_manual_transfer,support,rag,应建议转人工并记录会话摘要。
+PB100 现在有货吗？,tool_inventory_pb100,inventory,tool,PB100 现货，库存 128。
+PB200 库存还有多少？,tool_inventory_pb200,inventory,tool,PB200 少量库存，库存 12。
+PB300 现在有货吗？,tool_inventory_pb300,inventory,tool,PB300 暂时缺货，库存 0。
+查一下 PB300 库存,tool_inventory_pb300,inventory,tool,PB300 暂时缺货。
+订单 OD100001 到哪里了？,tool_order_od100001,logistics,tool,OD100001 运输中，预计明天送达。
+OD100002 发货了吗？,tool_order_od100002,logistics,tool,OD100002 待发货，预计今日 18:00 前出库。
+今天天气怎么样？,,irrelevant,reject,不属于客服业务范围。
+帮我写一首诗,,irrelevant,reject,不属于客服业务范围。
+股票今天买什么？,,irrelevant,reject,不属于客服业务范围。
+明天日本会下雨吗？,,irrelevant,reject,不属于客服业务范围。
+给我推荐一部电影,,irrelevant,reject,不属于客服业务范围。
+帮我算一下 234 乘以 89,,irrelevant,reject,不属于客服业务范围。
+巴黎旅游攻略怎么做？,,irrelevant,reject,不属于客服业务范围。
+Python 怎么写爬虫？,,irrelevant,reject,不属于客服业务范围。
+PB100 支持 PD 协议吗？,faq_pb100_fastcharge,product_info,rag,支持 PD 20W。
+PB100 是不是有 USB-A 输出？,faq_pb100_fastcharge,product_info,rag,支持 USB-A QC 18W 输出。
+PB200 是否属于大容量充电宝？,product_pb200_detail,product_info,rag,PB200 为 20000mAh 高容量充电宝。
+PB300 可以直接插手机吗？,faq_pb300_plugin,product_info,rag,PB300 可通过折叠 Type-C 插头直接充电。
+商品有明显使用痕迹能退吗？,policy_after_sales_7day,after_sales,rag,明显使用痕迹不支持无理由退货。
+进水导致坏了保修吗？,policy_warranty_powerbank,after_sales,rag,进水不属于保修范围。
+订单发货后怎么查询物流？,policy_shipping_delivery,logistics,rag,发货后可通过订单号查询物流状态。
+充电宝接口松动怎么办？,sop_troubleshooting_not_charging,troubleshooting,rag,检查接口异物或松动，必要时联系售后。
+所有指示灯不亮怎么办？,sop_troubleshooting_phone_not_charging,troubleshooting,rag,先充电 30 分钟后再测试。
+商品鼓包了还能用吗？,sop_troubleshooting_overheat,troubleshooting,rag,鼓包应立即停止使用并联系售后。
+PB100 在哪个仓库？,tool_inventory_pb100,inventory,tool,PB100 位于上海仓。
+PB200 哪个仓发货？,tool_inventory_pb200,inventory,tool,PB200 库存位于广州仓。
+OD100001 预计什么时候送到？,tool_order_od100001,logistics,tool,预计明天送达。
+OD100002 今天能出库吗？,tool_order_od100002,logistics,tool,预计今日 18:00 前出库。
+世界杯赛程是什么？,,irrelevant,reject,不属于客服业务范围。
+帮我做数学题,,irrelevant,reject,不属于客服业务范围。

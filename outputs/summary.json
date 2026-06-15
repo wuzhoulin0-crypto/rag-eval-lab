@@ -1,0 +1,62 @@
+[
+  {
+    "strategy": "bm25",
+    "num_queries": 65,
+    "num_rag_queries": 45,
+    "route_accuracy": 0.9231,
+    "tool_call_accuracy": 0.8,
+    "reject_accuracy": 0.9,
+    "hit@1": 0.8444,
+    "hit@3": 0.9333,
+    "hit@5": 0.9556,
+    "mrr": 0.8907,
+    "avg_latency_ms": 0.08,
+    "p95_latency_ms": 0.154,
+    "bad_case_count": 6
+  },
+  {
+    "strategy": "hybrid_rrf",
+    "num_queries": 65,
+    "num_rag_queries": 45,
+    "route_accuracy": 0.9231,
+    "tool_call_accuracy": 0.8,
+    "reject_accuracy": 0.9,
+    "hit@1": 0.8444,
+    "hit@3": 0.9556,
+    "hit@5": 0.9556,
+    "mrr": 0.8963,
+    "avg_latency_ms": 0.213,
+    "p95_latency_ms": 0.367,
+    "bad_case_count": 5
+  },
+  {
+    "strategy": "hybrid_rrf_rerank",
+    "num_queries": 65,
+    "num_rag_queries": 45,
+    "route_accuracy": 0.9231,
+    "tool_call_accuracy": 0.8,
+    "reject_accuracy": 0.9,
+    "hit@1": 0.8889,
+    "hit@3": 0.9556,
+    "hit@5": 0.9556,
+    "mrr": 0.9185,
+    "avg_latency_ms": 0.265,
+    "p95_latency_ms": 0.445,
+    "bad_case_count": 5
+  },
+  {
+    "strategy": "tfidf",
+    "num_queries": 65,
+    "num_rag_queries": 45,
+    "route_accuracy": 0.9231,
+    "tool_call_accuracy": 0.8,
+    "reject_accuracy": 0.9,
+    "hit@1": 0.8444,
+    "hit@3": 0.9333,
+    "hit@5": 0.9556,
+    "mrr": 0.8944,
+    "avg_latency_ms": 0.09,
+    "p95_latency_ms": 0.161,
+    "bad_case_count": 6
+  }
+]

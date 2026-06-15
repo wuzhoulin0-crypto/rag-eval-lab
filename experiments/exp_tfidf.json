@@ -1,0 +1,3116 @@
+{
+  "experiment_id": "dfc25b96",
+  "strategy": "tfidf",
+  "top_k": 5,
+  "config": {
+    "strategy": "tfidf",
+    "rerank": false
+  },
+  "summary": {
+    "num_queries": 65,
+    "num_rag_queries": 45,
+    "route_accuracy": 0.9231,
+    "tool_call_accuracy": 0.8,
+    "reject_accuracy": 0.9,
+    "hit@1": 0.8444,
+    "hit@3": 0.9333,
+    "hit@5": 0.9556,
+    "mrr": 0.8944,
+    "avg_latency_ms": 0.09,
+    "p95_latency_ms": 0.161,
+    "bad_case_count": 6
+  },
+  "traces": [
+    {
+      "query": "PB100 支持 20W 快充吗？",
+      "expected_chunk_id": "faq_pb100_fastcharge",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.161,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.83581,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.368104,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.204828,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.181326,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.173609,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB100 能不能快充？",
+      "expected_chunk_id": "faq_pb100_fastcharge",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.121,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.559088,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.366054,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.212094,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.181942,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.163306,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB100 输出功率是多少？",
+      "expected_chunk_id": "product_pb100_detail",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.155,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.409616,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.386206,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.26695,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.174121,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.132531,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB100 可以带上飞机吗？",
+      "expected_chunk_id": "faq_pb100_flight",
+      "query_type": "policy",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.13,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb100_flight",
+          "title": "PB100 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.833992,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.642854,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.319924,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.191723,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.160971,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "10000mAh 的 PB100 能上飞机吗？",
+      "expected_chunk_id": "faq_pb100_flight",
+      "query_type": "policy",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.16,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb100_flight",
+          "title": "PB100 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.68493,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.523321,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.363929,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.18249,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.145628,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB200 可以带上飞机吗？",
+      "expected_chunk_id": "faq_pb200_flight",
+      "query_type": "policy",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.125,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.753946,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "faq_pb100_flight",
+          "title": "PB100 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.726403,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.295569,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.213383,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tool_inventory_pb200",
+          "title": "PB200 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.110735,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB200 容量是多少？",
+      "expected_chunk_id": "product_pb200_detail",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.096,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.348439,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tool_inventory_pb200",
+          "title": "PB200 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.226973,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.191909,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.113162,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tool_order_od100002",
+          "title": "OD100002 订单物流工具返回",
+          "source": "data/mock_api/orders.json",
+          "doc_type": "tool",
+          "score": 0.08,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB200 支持多少瓦输出？",
+      "expected_chunk_id": "product_pb200_detail",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.126,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.541243,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.378037,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.276318,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "tool_inventory_pb200",
+          "title": "PB200 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.162978,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.132173,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB300 需要自带线吗？",
+      "expected_chunk_id": "faq_pb300_plugin",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.1,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.780564,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "product_pb300_detail",
+          "title": "VoltGo PB300 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.185014,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tool_inventory_pb300",
+          "title": "PB300 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.129868,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_cable_in_box",
+          "title": "包装内是否有数据线",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.090468,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.073447,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB300 是不是自带 Type-C 插头？",
+      "expected_chunk_id": "faq_pb300_plugin",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.124,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.440587,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "product_pb300_detail",
+          "title": "VoltGo PB300 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.378381,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tool_inventory_pb300",
+          "title": "PB300 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.131104,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.121519,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.082542,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB300 适合什么场景？",
+      "expected_chunk_id": "product_pb300_detail",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.1,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "product_pb300_detail",
+          "title": "VoltGo PB300 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.316166,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tool_inventory_pb300",
+          "title": "PB300 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.156542,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.154641,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_cable_in_box",
+          "title": "包装内是否有数据线",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.022098,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_color_options",
+          "title": "颜色选择",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.016559,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "退货需要满足什么条件？",
+      "expected_chunk_id": "policy_after_sales_7day",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.132,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_after_sales_7day",
+          "title": "7 天无理由退货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.303026,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_refund_process",
+          "title": "退款处理流程",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.259604,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.16814,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.156608,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.15387,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "7天无理由退货有什么要求？",
+      "expected_chunk_id": "policy_after_sales_7day",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.168,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_after_sales_7day",
+          "title": "7 天无理由退货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.695141,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_refund_process",
+          "title": "退款处理流程",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.236464,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.150733,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.148412,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.116869,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "签收后多久可以换货？",
+      "expected_chunk_id": "policy_after_sales_15day_exchange",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.137,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_refund_process",
+          "title": "退款处理流程",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.271395,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.263417,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "policy_after_sales_7day",
+          "title": "7 天无理由退货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.243882,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_pb100_flight",
+          "title": "PB100 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.109772,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.10773,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "bad_case_type": null
+    },
+    {
+      "query": "质量问题可以换新吗？",
+      "expected_chunk_id": "policy_after_sales_15day_exchange",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.116,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.407834,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "faq_pb100_flight",
+          "title": "PB100 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.224644,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.183208,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.112606,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.092812,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "充电宝保修多久？",
+      "expected_chunk_id": "policy_warranty_powerbank",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.11,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_warranty_powerbank",
+          "title": "充电宝质保规则",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.634592,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.2494,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.145163,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.128622,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.097823,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB200 保修期多长？",
+      "expected_chunk_id": "policy_warranty_powerbank",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.101,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_warranty_powerbank",
+          "title": "充电宝质保规则",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.566791,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.240403,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.131797,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.110655,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tool_inventory_pb200",
+          "title": "PB200 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.110303,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "申请退款多久到账？",
+      "expected_chunk_id": "policy_refund_process",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.119,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_refund_process",
+          "title": "退款处理流程",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.397056,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_after_sales_7day",
+          "title": "7 天无理由退货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.242542,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.197663,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.191554,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.104693,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "退货退款流程是什么？",
+      "expected_chunk_id": "policy_refund_process",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.123,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_refund_process",
+          "title": "退款处理流程",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.512371,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_after_sales_7day",
+          "title": "7 天无理由退货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.279776,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.167065,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.128465,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.118544,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "订单一般什么时候发货？",
+      "expected_chunk_id": "policy_shipping_delivery",
+      "query_type": "logistics",
+      "expected_route": "rag",
+      "predicted_route": "tool",
+      "strategy": "tfidf",
+      "latency_ms": 0.01,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": "wrong_route"
+    },
+    {
+      "query": "节假日物流会延迟吗？",
+      "expected_chunk_id": "policy_shipping_delivery",
+      "query_type": "logistics",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.132,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_shipping_delivery",
+          "title": "物流配送规则",
+          "source": "data/documents/shipping.md",
+          "doc_type": "policy",
+          "score": 0.482673,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tool_order_od100001",
+          "title": "OD100001 订单物流工具返回",
+          "source": "data/mock_api/orders.json",
+          "doc_type": "tool",
+          "score": 0.337178,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tool_order_od100002",
+          "title": "OD100002 订单物流工具返回",
+          "source": "data/mock_api/orders.json",
+          "doc_type": "tool",
+          "score": 0.313251,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "policy_invoice",
+          "title": "发票规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.13155,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_refund_process",
+          "title": "退款处理流程",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.130755,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB100 充不进去电怎么办？",
+      "expected_chunk_id": "sop_troubleshooting_not_charging",
+      "query_type": "troubleshooting",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.162,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.299372,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.274202,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.270719,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "policy_warranty_powerbank",
+          "title": "充电宝质保规则",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.219512,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.183473,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "充电宝无法充电怎么处理？",
+      "expected_chunk_id": "sop_troubleshooting_not_charging",
+      "query_type": "troubleshooting",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.143,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.593239,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.434744,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.322913,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "policy_warranty_powerbank",
+          "title": "充电宝质保规则",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.20187,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.183165,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "手机连上充电宝没有反应怎么办？",
+      "expected_chunk_id": "sop_troubleshooting_phone_not_charging",
+      "query_type": "troubleshooting",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.149,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.3841,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.236195,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.166303,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.138245,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.12942,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "手机无法被充电宝充电怎么排查？",
+      "expected_chunk_id": "sop_troubleshooting_phone_not_charging",
+      "query_type": "troubleshooting",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.157,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.637193,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.426264,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.243049,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "policy_warranty_powerbank",
+          "title": "充电宝质保规则",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.175884,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.13179,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "充电宝发热正常吗？",
+      "expected_chunk_id": "sop_troubleshooting_overheat",
+      "query_type": "troubleshooting",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.13,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.508327,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.297065,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.279067,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "policy_warranty_powerbank",
+          "title": "充电宝质保规则",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.187549,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.128555,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "充电宝烫手怎么办？",
+      "expected_chunk_id": "sop_troubleshooting_overheat",
+      "query_type": "troubleshooting",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.126,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.36817,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.344073,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.341083,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "policy_warranty_powerbank",
+          "title": "充电宝质保规则",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.21534,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.147604,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "bad_case_type": null
+    },
+    {
+      "query": "包装里有数据线吗？",
+      "expected_chunk_id": "faq_cable_in_box",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.101,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_cable_in_box",
+          "title": "包装内是否有数据线",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.690902,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.189583,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.100814,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.027265,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.026928,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "买充电宝会送 C-C 线吗？",
+      "expected_chunk_id": "faq_cable_in_box",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.11,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.267633,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.254103,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.216942,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_cable_in_box",
+          "title": "包装内是否有数据线",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.120938,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.108811,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "bad_case_type": "correct_chunk_rank_too_low"
+    },
+    {
+      "query": "PB100 有什么颜色？",
+      "expected_chunk_id": "faq_color_options",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.116,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_color_options",
+          "title": "颜色选择",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.587657,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tool_inventory_pb100",
+          "title": "PB100 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.14595,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.137267,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_pb100_flight",
+          "title": "PB100 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.133207,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.131184,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB300 有粉色吗？",
+      "expected_chunk_id": "faq_color_options",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.087,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_color_options",
+          "title": "颜色选择",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.430702,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.189356,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tool_inventory_pb300",
+          "title": "PB300 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.147285,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "product_pb300_detail",
+          "title": "VoltGo PB300 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.129842,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_cable_in_box",
+          "title": "包装内是否有数据线",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.083758,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "怎么申请电子发票？",
+      "expected_chunk_id": "policy_invoice",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.107,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_invoice",
+          "title": "发票规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.52107,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.081988,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.060162,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.056348,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_refund_process",
+          "title": "退款处理流程",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.054085,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "开发票需要多久？",
+      "expected_chunk_id": "policy_invoice",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.093,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_invoice",
+          "title": "发票规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.420096,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.198221,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.044156,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.042683,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.037371,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "什么时候需要转人工？",
+      "expected_chunk_id": "policy_manual_transfer",
+      "query_type": "support",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.108,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.428524,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.196453,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.08979,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "tool_inventory_pb300",
+          "title": "PB300 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.065821,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tool_inventory_pb100",
+          "title": "PB100 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.035842,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "连续两轮没解决问题怎么办？",
+      "expected_chunk_id": "policy_manual_transfer",
+      "query_type": "support",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.135,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.284139,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.066692,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.02912,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.028491,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.02721,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB100 现在有货吗？",
+      "expected_chunk_id": "tool_inventory_pb100",
+      "query_type": "inventory",
+      "expected_route": "tool",
+      "predicted_route": "tool",
+      "strategy": "tfidf",
+      "latency_ms": 0.009,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB200 库存还有多少？",
+      "expected_chunk_id": "tool_inventory_pb200",
+      "query_type": "inventory",
+      "expected_route": "tool",
+      "predicted_route": "tool",
+      "strategy": "tfidf",
+      "latency_ms": 0.004,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB300 现在有货吗？",
+      "expected_chunk_id": "tool_inventory_pb300",
+      "query_type": "inventory",
+      "expected_route": "tool",
+      "predicted_route": "tool",
+      "strategy": "tfidf",
+      "latency_ms": 0.003,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "查一下 PB300 库存",
+      "expected_chunk_id": "tool_inventory_pb300",
+      "query_type": "inventory",
+      "expected_route": "tool",
+      "predicted_route": "tool",
+      "strategy": "tfidf",
+      "latency_ms": 0.004,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "订单 OD100001 到哪里了？",
+      "expected_chunk_id": "tool_order_od100001",
+      "query_type": "logistics",
+      "expected_route": "tool",
+      "predicted_route": "tool",
+      "strategy": "tfidf",
+      "latency_ms": 0.004,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "OD100002 发货了吗？",
+      "expected_chunk_id": "tool_order_od100002",
+      "query_type": "logistics",
+      "expected_route": "tool",
+      "predicted_route": "tool",
+      "strategy": "tfidf",
+      "latency_ms": 0.003,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "今天天气怎么样？",
+      "expected_chunk_id": "",
+      "query_type": "irrelevant",
+      "expected_route": "reject",
+      "predicted_route": "reject",
+      "strategy": "tfidf",
+      "latency_ms": 0.001,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "帮我写一首诗",
+      "expected_chunk_id": "",
+      "query_type": "irrelevant",
+      "expected_route": "reject",
+      "predicted_route": "reject",
+      "strategy": "tfidf",
+      "latency_ms": 0.001,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "股票今天买什么？",
+      "expected_chunk_id": "",
+      "query_type": "irrelevant",
+      "expected_route": "reject",
+      "predicted_route": "reject",
+      "strategy": "tfidf",
+      "latency_ms": 0.001,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "明天日本会下雨吗？",
+      "expected_chunk_id": "",
+      "query_type": "irrelevant",
+      "expected_route": "reject",
+      "predicted_route": "reject",
+      "strategy": "tfidf",
+      "latency_ms": 0.002,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "给我推荐一部电影",
+      "expected_chunk_id": "",
+      "query_type": "irrelevant",
+      "expected_route": "reject",
+      "predicted_route": "reject",
+      "strategy": "tfidf",
+      "latency_ms": 0.001,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "帮我算一下 234 乘以 89",
+      "expected_chunk_id": "",
+      "query_type": "irrelevant",
+      "expected_route": "reject",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.109,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb100_flight",
+          "title": "PB100 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.134006,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_invoice",
+          "title": "发票规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.069585,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_cable_in_box",
+          "title": "包装内是否有数据线",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.059755,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.056796,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_refund_process",
+          "title": "退款处理流程",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.031208,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": "false_accept_should_reject"
+    },
+    {
+      "query": "巴黎旅游攻略怎么做？",
+      "expected_chunk_id": "",
+      "query_type": "irrelevant",
+      "expected_route": "reject",
+      "predicted_route": "reject",
+      "strategy": "tfidf",
+      "latency_ms": 0.002,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "Python 怎么写爬虫？",
+      "expected_chunk_id": "",
+      "query_type": "irrelevant",
+      "expected_route": "reject",
+      "predicted_route": "reject",
+      "strategy": "tfidf",
+      "latency_ms": 0.001,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB100 支持 PD 协议吗？",
+      "expected_chunk_id": "faq_pb100_fastcharge",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.115,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.742823,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.342633,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.199473,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.191728,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_pb100_flight",
+          "title": "PB100 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.140068,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB100 是不是有 USB-A 输出？",
+      "expected_chunk_id": "faq_pb100_fastcharge",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.123,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.428584,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.406526,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.250539,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.234094,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.166904,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB200 是否属于大容量充电宝？",
+      "expected_chunk_id": "product_pb200_detail",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.168,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.425469,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.299844,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.254366,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.234893,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tool_inventory_pb200",
+          "title": "PB200 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.141378,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB300 可以直接插手机吗？",
+      "expected_chunk_id": "faq_pb300_plugin",
+      "query_type": "product_info",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.124,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.359805,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "faq_pb100_flight",
+          "title": "PB100 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.247993,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.199572,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "product_pb300_detail",
+          "title": "VoltGo PB300 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.177064,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.162605,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "商品有明显使用痕迹能退吗？",
+      "expected_chunk_id": "policy_after_sales_7day",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.151,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_after_sales_7day",
+          "title": "7 天无理由退货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.278898,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_refund_process",
+          "title": "退款处理流程",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.122815,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.071041,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_cable_in_box",
+          "title": "包装内是否有数据线",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.07029,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.055842,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "进水导致坏了保修吗？",
+      "expected_chunk_id": "policy_warranty_powerbank",
+      "query_type": "after_sales",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.126,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "policy_warranty_powerbank",
+          "title": "充电宝质保规则",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.61688,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_after_sales_15day_exchange",
+          "title": "15 天质量问题换货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.298693,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_pb300_plugin",
+          "title": "PB300 需要自带线吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.022546,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "faq_pb200_flight",
+          "title": "PB200 可以带上飞机吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.022059,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "faq_pb100_fastcharge",
+          "title": "PB100 支持快充吗？",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.021068,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "订单发货后怎么查询物流？",
+      "expected_chunk_id": "policy_shipping_delivery",
+      "query_type": "logistics",
+      "expected_route": "rag",
+      "predicted_route": "tool",
+      "strategy": "tfidf",
+      "latency_ms": 0.007,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": "wrong_route"
+    },
+    {
+      "query": "充电宝接口松动怎么办？",
+      "expected_chunk_id": "sop_troubleshooting_not_charging",
+      "query_type": "troubleshooting",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.119,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.348504,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.250316,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.100411,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.100173,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.088381,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "所有指示灯不亮怎么办？",
+      "expected_chunk_id": "sop_troubleshooting_phone_not_charging",
+      "query_type": "troubleshooting",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.115,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.225927,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.14755,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "faq_cable_in_box",
+          "title": "包装内是否有数据线",
+          "source": "data/documents/faq.md",
+          "doc_type": "faq",
+          "score": 0.039137,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "product_pb200_detail",
+          "title": "VoltGo PB200 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.022477,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_after_sales_7day",
+          "title": "7 天无理由退货",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.013313,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "商品鼓包了还能用吗？",
+      "expected_chunk_id": "sop_troubleshooting_overheat",
+      "query_type": "troubleshooting",
+      "expected_route": "rag",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.129,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "sop_troubleshooting_overheat",
+          "title": "充电宝异常发热",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.265996,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "policy_warranty_powerbank",
+          "title": "充电宝质保规则",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.167975,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "sop_troubleshooting_phone_not_charging",
+          "title": "手机无法被充电宝充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.154328,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "sop_troubleshooting_not_charging",
+          "title": "充电宝无法充电",
+          "source": "data/documents/troubleshooting.md",
+          "doc_type": "sop",
+          "score": 0.15312,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_manual_transfer",
+          "title": "转人工规则",
+          "source": "data/documents/service_policy.md",
+          "doc_type": "policy",
+          "score": 0.149849,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "PB100 在哪个仓库？",
+      "expected_chunk_id": "tool_inventory_pb100",
+      "query_type": "inventory",
+      "expected_route": "tool",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.107,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "tool_inventory_pb100",
+          "title": "PB100 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.611646,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tool_inventory_pb200",
+          "title": "PB200 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.475451,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tool_inventory_pb300",
+          "title": "PB300 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.462453,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "tool_order_od100002",
+          "title": "OD100002 订单物流工具返回",
+          "source": "data/mock_api/orders.json",
+          "doc_type": "tool",
+          "score": 0.304038,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_refund_process",
+          "title": "退款处理流程",
+          "source": "data/documents/after_sales.md",
+          "doc_type": "policy",
+          "score": 0.233379,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": "wrong_route"
+    },
+    {
+      "query": "PB200 哪个仓发货？",
+      "expected_chunk_id": "tool_inventory_pb200",
+      "query_type": "inventory",
+      "expected_route": "tool",
+      "predicted_route": "tool",
+      "strategy": "tfidf",
+      "latency_ms": 0.007,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "OD100001 预计什么时候送到？",
+      "expected_chunk_id": "tool_order_od100001",
+      "query_type": "logistics",
+      "expected_route": "tool",
+      "predicted_route": "rag",
+      "strategy": "tfidf",
+      "latency_ms": 0.138,
+      "top_results": [
+        {
+          "rank": 1,
+          "chunk_id": "tool_order_od100001",
+          "title": "OD100001 订单物流工具返回",
+          "source": "data/mock_api/orders.json",
+          "doc_type": "tool",
+          "score": 0.301654,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tool_order_od100002",
+          "title": "OD100002 订单物流工具返回",
+          "source": "data/mock_api/orders.json",
+          "doc_type": "tool",
+          "score": 0.142854,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tool_inventory_pb300",
+          "title": "PB300 库存工具返回",
+          "source": "data/mock_api/inventory.json",
+          "doc_type": "tool",
+          "score": 0.038684,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "product_pb100_detail",
+          "title": "VoltGo PB100 商品详情",
+          "source": "data/documents/products.md",
+          "doc_type": "product",
+          "score": 0.037124,
+          "strategy": "tfidf"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "policy_shipping_delivery",
+          "title": "物流配送规则",
+          "source": "data/documents/shipping.md",
+          "doc_type": "policy",
+          "score": 0.032173,
+          "strategy": "tfidf"
+        }
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 1.0,
+      "bad_case_type": "wrong_route"
+    },
+    {
+      "query": "OD100002 今天能出库吗？",
+      "expected_chunk_id": "tool_order_od100002",
+      "query_type": "logistics",
+      "expected_route": "tool",
+      "predicted_route": "tool",
+      "strategy": "tfidf",
+      "latency_ms": 0.006,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "世界杯赛程是什么？",
+      "expected_chunk_id": "",
+      "query_type": "irrelevant",
+      "expected_route": "reject",
+      "predicted_route": "reject",
+      "strategy": "tfidf",
+      "latency_ms": 0.001,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    },
+    {
+      "query": "帮我做数学题",
+      "expected_chunk_id": "",
+      "query_type": "irrelevant",
+      "expected_route": "reject",
+      "predicted_route": "reject",
+      "strategy": "tfidf",
+      "latency_ms": 0.001,
+      "top_results": [],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "bad_case_type": null
+    }
+  ]
+}

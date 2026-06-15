@@ -1,0 +1,26 @@
+{
+  "num_chunks": 24,
+  "num_eval_items": 65,
+  "routes": {
+    "rag": 45,
+    "tool": 10,
+    "reject": 10
+  },
+  "query_types": {
+    "product_info": 16,
+    "policy": 3,
+    "after_sales": 12,
+    "logistics": 7,
+    "troubleshooting": 9,
+    "support": 2,
+    "inventory": 6,
+    "irrelevant": 10
+  },
+  "doc_types": {
+    "faq": 6,
+    "product": 3,
+    "policy": 7,
+    "sop": 3,
+    "tool": 5
+  }
+}

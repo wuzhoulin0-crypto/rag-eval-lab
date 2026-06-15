@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360">
+<rect width="100%" height="100%" fill="white"/>
+<text x="80" y="35" font-size="20" font-family="Arial" font-weight="bold">RAG Retrieval Strategy Comparison</text>
+<line x1="80" y1="300" x2="880" y2="300" stroke="#999"/>
+<line x1="80" y1="60" x2="80" y2="300" stroke="#999"/>
+<text x="110" y="330" font-size="12" font-family="Arial" transform="rotate(20 110,330)">bm25</text>
+<rect x="110" y="114.2" width="21" height="185.8" fill="#5B8FF9"/>
+<title>hit@1: 0.844</title>
+<rect x="134" y="94.7" width="21" height="205.3" fill="#61DDAA"/>
+<title>hit@3: 0.933</title>
+<rect x="158" y="89.8" width="21" height="210.2" fill="#65789B"/>
+<title>hit@5: 0.956</title>
+<rect x="182" y="104.0" width="21" height="196.0" fill="#F6BD16"/>
+<title>mrr: 0.891</title>
+<rect x="206" y="96.9" width="21" height="203.1" fill="#7262fd"/>
+<title>route_accuracy: 0.923</title>
+<text x="290" y="330" font-size="12" font-family="Arial" transform="rotate(20 290,330)">hybrid_rrf</text>
+<rect x="290" y="114.2" width="21" height="185.8" fill="#5B8FF9"/>
+<title>hit@1: 0.844</title>
+<rect x="314" y="89.8" width="21" height="210.2" fill="#61DDAA"/>
+<title>hit@3: 0.956</title>
+<rect x="338" y="89.8" width="21" height="210.2" fill="#65789B"/>
+<title>hit@5: 0.956</title>
+<rect x="362" y="102.8" width="21" height="197.2" fill="#F6BD16"/>
+<title>mrr: 0.896</title>
+<rect x="386" y="96.9" width="21" height="203.1" fill="#7262fd"/>
+<title>route_accuracy: 0.923</title>
+<text x="470" y="330" font-size="12" font-family="Arial" transform="rotate(20 470,330)">hybrid_rrf_rerank</text>
+<rect x="470" y="104.4" width="21" height="195.6" fill="#5B8FF9"/>
+<title>hit@1: 0.889</title>
+<rect x="494" y="89.8" width="21" height="210.2" fill="#61DDAA"/>
+<title>hit@3: 0.956</title>
+<rect x="518" y="89.8" width="21" height="210.2" fill="#65789B"/>
+<title>hit@5: 0.956</title>
+<rect x="542" y="97.9" width="21" height="202.1" fill="#F6BD16"/>
+<title>mrr: 0.918</title>
+<rect x="566" y="96.9" width="21" height="203.1" fill="#7262fd"/>
+<title>route_accuracy: 0.923</title>
+<text x="650" y="330" font-size="12" font-family="Arial" transform="rotate(20 650,330)">tfidf</text>
+<rect x="650" y="114.2" width="21" height="185.8" fill="#5B8FF9"/>
+<title>hit@1: 0.844</title>
+<rect x="674" y="94.7" width="21" height="205.3" fill="#61DDAA"/>
+<title>hit@3: 0.933</title>
+<rect x="698" y="89.8" width="21" height="210.2" fill="#65789B"/>
+<title>hit@5: 0.956</title>
+<rect x="722" y="103.2" width="21" height="196.8" fill="#F6BD16"/>
+<title>mrr: 0.894</title>
+<rect x="746" y="96.9" width="21" height="203.1" fill="#7262fd"/>
+<title>route_accuracy: 0.923</title>
+<rect x="690" y="70" width="12" height="12" fill="#5B8FF9"/>
+<text x="708" y="81" font-size="12" font-family="Arial">hit@1</text>
+<rect x="690" y="92" width="12" height="12" fill="#61DDAA"/>
+<text x="708" y="103" font-size="12" font-family="Arial">hit@3</text>
+<rect x="690" y="114" width="12" height="12" fill="#65789B"/>
+<text x="708" y="125" font-size="12" font-family="Arial">hit@5</text>
+<rect x="690" y="136" width="12" height="12" fill="#F6BD16"/>
+<text x="708" y="147" font-size="12" font-family="Arial">mrr</text>
+<rect x="690" y="158" width="12" height="12" fill="#7262fd"/>
+<text x="708" y="169" font-size="12" font-family="Arial">route_accuracy</text>
+</svg>
